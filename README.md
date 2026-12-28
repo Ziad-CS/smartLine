@@ -172,4 +172,4 @@ smartLine/
 ## Author
 
 **Ziad Saleh**, Computer Science student at Helwan University, Egypt.
-[GitHub](https://github.com/Ziad-CS) · [LinkedIn](https://www.linkedin.com/in/ziad-cs)
+[GitHub](https://github.com/Ziad-CS) · [LinkedIn](https://www.linkedin.com/in/ziad-cs) · [Video Demo](https://youtu.be/kiY571xp0jQ?si=u00mwW1bnnJlQfe7)

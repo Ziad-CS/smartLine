@@ -1,3 +1,4 @@
+-- AI Help me alot in this File
 -- ==================== Delete All historical data ====================
   DELETE FROM service_logs;
   DELETE FROM queue_entries;
